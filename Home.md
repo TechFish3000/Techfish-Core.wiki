@@ -4,4 +4,4 @@ Welcome to the Techfish-Core wiki!
 
 [Blocks](https://github.com/TechFish3000/Techfish-Core/wiki/Blocks)
 
-Liquids
+[Liquids](https://github.com/TechFish3000/Techfish-Core/wiki/Liquids)
