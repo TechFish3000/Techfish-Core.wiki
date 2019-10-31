@@ -1,6 +1,6 @@
 Welcome to the Techfish-Core wiki!
 
-Items
+[Items](https://github.com/TechFish3000/Techfish-Core/wiki/Items)
 
 Blocks
 
